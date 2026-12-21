@@ -4,95 +4,426 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="theme-color" content="#101010">
-  <meta name="description" content="DRISS NOIR — Beyond the visible. A world of books, visual art and ideas.">
+  <meta name="description" content="DRISS NOIR — Beyond the visible. An independent creative space exploring books, visual art and ideas.">
+
   <title>DRISS NOIR — Beyond the Visible</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-  <header class="header">
-    <a href="#home" class="logo">DRISS <span>NOIR.</span></a>
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <span>DRISS NOIR</span>
+    <div class="loader-line"></div>
+  </div>
 
-    <nav class="navigation">
+  <!-- HEADER -->
+  <header class="header" id="header">
+
+    <a href="#home" class="logo">
+      DRISS <span>NOIR.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
       <a href="#books">BOOKS</a>
       <a href="#art">VISUAL ART</a>
       <a href="#videos">VIDEOS</a>
     </nav>
 
-    <span class="menu-label">INDEPENDENT CREATIVE SPACE</span>
+    <a href="#contact" class="header-contact">
+      GET IN TOUCH <span>↗</span>
+    </a>
+
   </header>
+
 
   <main>
 
+    <!-- HERO -->
     <section class="hero" id="home">
-      <p class="eyebrow">AN INDEPENDENT CREATIVE UNIVERSE</p>
 
-      <h1>DRISS<br><span>NOIR.</span></h1>
+      <div class="hero-background">
+        <div class="hero-glow"></div>
+        <div class="hero-grid"></div>
+      </div>
 
-      <p class="slogan">BEYOND THE VISIBLE.</p>
+      <div class="hero-content">
 
-      <p class="intro">
-        A space for ideas, stories and visual expressions.
-        Explore a world beyond what the eyes can see.
-      </p>
+        <p class="eyebrow">
+          INDEPENDENT CREATIVE SPACE
+        </p>
 
-      <a href="#books" class="explore-link">EXPLORE THE WORLD ↓</a>
+        <h1>
+          BEYOND<br>
+          THE <span>VISIBLE.</span>
+        </h1>
 
-      <span class="hero-index">01 / THE BEGINNING</span>
+        <p class="hero-description">
+          A space where thoughts become stories,
+          imagination becomes art, and ideas
+          find their own dimension.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#books" class="btn-primary">
+            EXPLORE THE WORLD <span>↗</span>
+          </a>
+
+          <a href="#about" class="btn-secondary">
+            DISCOVER MORE
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>CREATIVE / LITERARY / VISUAL</span>
+        <span>EST. 2026</span>
+        <a href="#about">SCROLL TO EXPLORE ↓</a>
+      </div>
+
     </section>
 
-    <section class="content-section" id="books">
+
+    <!-- ABOUT -->
+    <section class="about section-padding" id="about">
+
       <div class="section-heading">
-        <span>01 — LITERATURE</span>
-        <h2>BOOKS<span>.</span></h2>
+        <span class="section-number">01 / INTRODUCTION</span>
+        <span class="section-line"></span>
       </div>
-      <p class="section-description">
-        Stories, thoughts and worlds written beyond imagination.
-      </p>
-      <div class="empty-state">
-        <span>01</span>
-        <p>BOOK COLLECTION — COMING SOON</p>
+
+      <div class="about-content">
+
+        <div class="about-label">
+          <span class="red-dot"></span>
+          THE WORLD OF DRISS NOIR
+        </div>
+
+        <h2>
+          Not everything<br>
+          needs to be <span>seen.</span>
+        </h2>
+
+        <div class="about-bottom">
+
+          <p>
+            DRISS NOIR is an independent creative space
+            built around imagination, literature,
+            visual expression and unconventional ideas.
+
+            A place for creations that go beyond
+            what appears on the surface.
+          </p>
+
+          <a href="#books" class="text-link">
+            EXPLORE THE COLLECTION ↗
+          </a>
+
+        </div>
+
       </div>
+
     </section>
 
-    <section class="content-section" id="art">
+
+    <!-- BOOKS -->
+    <section class="books section-padding" id="books">
+
       <div class="section-heading">
-        <span>02 — VISUAL EXPRESSION</span>
-        <h2>VISUAL ART<span>.</span></h2>
+        <span class="section-number">02 / LITERATURE</span>
+        <span class="section-line"></span>
+        <span class="section-category">BOOKS & WRITING</span>
       </div>
-      <p class="section-description">
-        Visual interpretations of psychology, philosophy and the human mind.
-      </p>
-      <div class="empty-state">
-        <span>02</span>
-        <p>ART COLLECTION — COMING SOON</p>
+
+      <div class="section-intro">
+
+        <div>
+          <p class="eyebrow">WORDS THAT REMAIN</p>
+          <h2>THE <span>LIBRARY.</span></h2>
+        </div>
+
+        <p>
+          Stories, ideas and perspectives
+          collected between the pages.
+        </p>
+
       </div>
+
+      <div class="books-grid">
+
+        <!-- BOOK 01 -->
+        <article class="book-card">
+
+          <div class="book-cover cover-one">
+            <span class="cover-index">DN / 001</span>
+            <div class="cover-art">
+              <span>BOOK<br>01</span>
+            </div>
+            <span class="cover-bottom">DRISS NOIR EDITIONS</span>
+          </div>
+
+          <div class="book-info">
+            <span class="item-category">BOOK / FICTION</span>
+            <h3>YOUR BOOK TITLE</h3>
+            <p>
+              Add your book description here.
+              Introduce the story and its central ideas.
+            </p>
+            <a href="#" class="item-link">
+              DISCOVER BOOK <span>↗</span>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- BOOK 02 -->
+        <article class="book-card">
+
+          <div class="book-cover cover-two">
+            <span class="cover-index">DN / 002</span>
+            <div class="cover-art">
+              <span>BOOK<br>02</span>
+            </div>
+            <span class="cover-bottom">DRISS NOIR EDITIONS</span>
+          </div>
+
+          <div class="book-info">
+            <span class="item-category">BOOK / NON-FICTION</span>
+            <h3>YOUR BOOK TITLE</h3>
+            <p>
+              Add a short description of your
+              second book here.
+            </p>
+            <a href="#" class="item-link">
+              DISCOVER BOOK <span>↗</span>
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+
+      <div class="section-footer">
+        <span>MORE STORIES COMING SOON</span>
+        <span>02 / 05</span>
+      </div>
+
     </section>
 
-    <section class="content-section" id="videos">
+
+    <!-- VISUAL ART -->
+    <section class="art section-padding" id="art">
+
       <div class="section-heading">
-        <span>03 — MOTION & IDEAS</span>
-        <h2>VIDEOS<span>.</span></h2>
+        <span class="section-number">03 / VISUAL EXPRESSION</span>
+        <span class="section-line"></span>
+        <span class="section-category">ART & IMAGINATION</span>
       </div>
-      <p class="section-description">
-        Moving images, creative projects and visual stories.
+
+      <div class="section-intro">
+
+        <div>
+          <p class="eyebrow">BEYOND THE FRAME</p>
+          <h2>VISUAL <span>ART.</span></h2>
+        </div>
+
+        <p>
+          Visual interpretations of thoughts,
+          emotions and the unseen dimensions
+          of the human experience.
+        </p>
+
+      </div>
+
+      <div class="art-grid">
+
+        <article class="art-card art-placeholder art-one">
+          <div class="art-placeholder-content">
+            <span>DN / ART 001</span>
+            <span>YOUR ARTWORK</span>
+          </div>
+          <div class="art-caption">
+            <h3>UNTITLED / 001</h3>
+            <span>VISUAL STUDY</span>
+          </div>
+        </article>
+
+        <article class="art-card art-placeholder art-two">
+          <div class="art-placeholder-content">
+            <span>DN / ART 002</span>
+            <span>YOUR ARTWORK</span>
+          </div>
+          <div class="art-caption">
+            <h3>UNTITLED / 002</h3>
+            <span>DIGITAL ART</span>
+          </div>
+        </article>
+
+        <article class="art-card art-placeholder art-three">
+          <div class="art-placeholder-content">
+            <span>DN / ART 003</span>
+            <span>YOUR ARTWORK</span>
+          </div>
+          <div class="art-caption">
+            <h3>UNTITLED / 003</h3>
+            <span>EXPERIMENTAL</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="art-note">
+        EACH IMAGE HAS A STORY BEYOND ITS FRAME.
       </p>
-      <div class="empty-state">
-        <span>03</span>
-        <p>VIDEO COLLECTION — COMING SOON</p>
+
+    </section>
+
+
+    <!-- VIDEOS -->
+    <section class="videos section-padding" id="videos">
+
+      <div class="section-heading">
+        <span class="section-number">04 / MOTION & STORY</span>
+        <span class="section-line"></span>
+        <span class="section-category">VIDEO ARCHIVE</span>
       </div>
+
+      <div class="section-intro">
+
+        <div>
+          <p class="eyebrow">IDEAS IN MOTION</p>
+          <h2>SELECTED <span>VIDEOS.</span></h2>
+        </div>
+
+        <p>
+          A collection of visual stories,
+          creative experiments and ideas
+          worth exploring.
+        </p>
+
+      </div>
+
+      <div class="videos-grid">
+
+        <article class="video-card">
+
+          <a href="#" class="video-thumbnail">
+            <div class="play-icon">▶</div>
+            <span class="video-index">VIDEO / 001</span>
+          </a>
+
+          <div class="video-info">
+            <span class="item-category">VIDEO / YOUTUBE</span>
+            <h3>YOUR VIDEO TITLE</h3>
+            <p>Add your video description here.</p>
+            <a href="#" class="item-link">
+              WATCH ON YOUTUBE ↗
+            </a>
+          </div>
+
+        </article>
+
+        <article class="video-card">
+
+          <a href="#" class="video-thumbnail video-thumbnail-two">
+            <div class="play-icon">▶</div>
+            <span class="video-index">VIDEO / 002</span>
+          </a>
+
+          <div class="video-info">
+            <span class="item-category">VIDEO / YOUTUBE</span>
+            <h3>YOUR VIDEO TITLE</h3>
+            <p>Add your video description here.</p>
+            <a href="#" class="item-link">
+              WATCH ON YOUTUBE ↗
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact section-padding" id="contact">
+
+      <div class="contact-inner">
+
+        <p class="eyebrow">OPEN TO CREATIVE CONNECTIONS</p>
+
+        <h2>
+          HAVE SOMETHING<br>
+          TO <span>SHARE?</span>
+        </h2>
+
+        <p>
+          Ideas, conversations and meaningful
+          creative connections are always welcome.
+        </p>
+
+        <a href="mailto:YOUR_EMAIL@example.com"
+           class="btn-primary">
+          GET IN TOUCH ↗
+        </a>
+
+      </div>
+
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
   <footer class="footer">
-    <a href="#home" class="logo">DRISS <span>NOIR.</span></a>
-    <p>BEYOND THE VISIBLE.</p>
-    <p class="copyright">© 2026 DRISS NOIR. ALL RIGHTS RESERVED.</p>
+
+    <div class="footer-top">
+
+      <a href="#home" class="footer-logo">
+        DRISS NOIR<span>.</span>
+      </a>
+
+      <p>BEYOND THE VISIBLE.</p>
+
+      <a href="#home" class="back-top">
+        BACK TO TOP ↑
+      </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <span>© 2026 DRISS NOIR. ALL RIGHTS RESERVED.</span>
+
+      <span>AN INDEPENDENT CREATIVE SPACE.</span>
+
+      <span>MADE BEYOND THE VISIBLE.</span>
+
+    </div>
+
   </footer>
+
+
+  <script src="script.js"></script>
 
 </body>
 </html>
