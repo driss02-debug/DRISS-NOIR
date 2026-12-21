@@ -1,0 +1,281 @@
+
+/* =================================
+   DRISS NOIR — VISUAL IDENTITY
+   BEYOND THE VISIBLE.
+================================= */
+
+:root {
+  --black: #101010;
+  --white: #F3F1ED;
+  --red: #8B1726;
+  --grey: #777777;
+  --dark-grey: #1a1a1a;
+  --border: rgba(243, 241, 237, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+
+.header {
+  min-height: 90px;
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--red);
+}
+
+.navigation {
+  display: flex;
+  gap: 32px;
+}
+
+.navigation a {
+  color: var(--grey);
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.navigation a:hover {
+  color: var(--white);
+}
+
+.menu-label {
+  font-size: 9px;
+  color: var(--grey);
+  letter-spacing: 2px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 85vh;
+  padding: 120px 10% 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: clamp(75px, 14vw, 180px);
+  line-height: 0.85;
+  letter-spacing: -8px;
+  font-weight: 900;
+}
+
+.hero h1 span {
+  color: var(--red);
+}
+
+.slogan {
+  margin-top: 35px;
+  font-size: 15px;
+  letter-spacing: 7px;
+}
+
+.intro {
+  color: var(--grey);
+  max-width: 420px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.explore-link {
+  width: fit-content;
+  margin-top: 45px;
+  padding: 14px 25px;
+  border: 1px solid var(--red);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.explore-link:hover {
+  background: var(--red);
+}
+
+.hero-index {
+  position: absolute;
+  bottom: 35px;
+  right: 7%;
+  color: var(--grey);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* CONTENT SECTIONS */
+
+.content-section {
+  padding: 110px 10%;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-heading span {
+  color: var(--grey);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  margin-top: 12px;
+  font-size: clamp(42px, 8vw, 85px);
+  letter-spacing: -3px;
+  line-height: 1.1;
+}
+
+.section-heading h2 span {
+  color: var(--red);
+  font-size: inherit;
+}
+
+.section-description {
+  color: var(--grey);
+  font-size: 14px;
+  margin-top: 20px;
+  max-width: 500px;
+}
+
+.empty-state {
+  margin-top: 55px;
+  min-height: 180px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 35px;
+  transition: 0.3s;
+}
+
+.empty-state:hover {
+  border-color: var(--red);
+  background: rgba(139, 23, 38, 0.05);
+}
+
+.empty-state span {
+  color: var(--red);
+  font-size: 13px;
+}
+
+.empty-state p {
+  margin-top: 15px;
+  color: var(--grey);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.footer p {
+  margin-top: 15px;
+  color: var(--grey);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.footer .copyright {
+  margin-top: 35px;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .header {
+    padding: 20px 6%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .navigation a {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .menu-label {
+    font-size: 7px;
+  }
+
+  .hero {
+    min-height: 78vh;
+    padding: 90px 7% 100px;
+  }
+
+  .hero h1 {
+    font-size: clamp(65px, 17vw, 115px);
+    letter-spacing: -4px;
+  }
+
+  .slogan {
+    font-size: 11px;
+    letter-spacing: 4px;
+  }
+
+  .content-section {
+    padding: 80px 7%;
+  }
+
+  .empty-state {
+    min-height: 150px;
+  }
+
+  .hero-index {
+    right: 7%;
+    font-size: 8px;
+  }
+}
